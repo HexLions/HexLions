@@ -1,0 +1,229 @@
+{
+  "owner": "HexLions",
+  "exclude": [
+    "HexLions",
+    "HexLions.github.io"
+  ],
+  "projects": [
+    {
+      "repo": "hexdeck",
+      "icon": "⬡",
+      "title": "HexDeck",
+      "status": "Active",
+      "type": "Self-hosted / Homelab",
+      "lang": "Python / TypeScript",
+      "description": "A homelab dashboard that keeps up with the lab: live cards for **262 integrations** pushed to every open browser (one request per service), boards that fill any screen, a project roadmap and recurring maintenance tasks. Actions where the data is (restart a container, start a VM, wake a machine), a status page with uptime bars, notifications (Telegram, ntfy, Gotify, Discord, Web Push…), users and roles, OIDC, four languages. Fork of [nexdeck](https://github.com/DerKezorm/nexdeck), AGPL-3.0.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "SQLAlchemy",
+        "React",
+        "TypeScript",
+        "Docker"
+      ]
+    },
+    {
+      "repo": "stackpulse",
+      "icon": "📊",
+      "title": "StackPulse",
+      "status": "Active",
+      "type": "Self-hosted / Monitoring",
+      "lang": "Python",
+      "description": "CPU, memory, network, disk I/O and disk space **per Docker Compose stack** (not per container), with the last hour of history as sparklines, for all your Docker hosts in one page. Finds the other hosts on your LAN by itself, lists cleanup candidates with the reclaimable total, read-only through a socket proxy. One Python file, standard library only, no database.",
+      "stack": [
+        "Python",
+        "Docker",
+        "Portainer",
+        "JSON API"
+      ]
+    },
+    {
+      "repo": "hexportal",
+      "icon": "🧭",
+      "title": "HexPortal",
+      "status": "New",
+      "type": "Self-hosted / Homelab",
+      "lang": "Python",
+      "description": "One page with a link to every web UI on your Docker hosts, grouped by Compose stack. Deploy a stack in Portainer and its link appears within seconds: no YAML, no bookmarks. Picks the right icon from ~3,600 dashboard-icons, skips non-web ports, works across hosts, honours Homepage labels. Read-only by design, one Python file, no dependencies.",
+      "stack": [
+        "Python",
+        "JavaScript",
+        "Docker",
+        "Portainer"
+      ]
+    },
+    {
+      "repo": "RackTemp",
+      "icon": "🌡️",
+      "title": "RackTemp",
+      "status": "Active",
+      "type": "Self-hosted / IoT",
+      "lang": "TypeScript / C++",
+      "description": "Self-hosted rack temperature & humidity monitor: ESP32-C3 + SHT31-D sensor, live web dashboard with WiFi signal strength, network sensor discovery, OTA firmware updates, SMTP/Telegram/Graph alerts, scheduled backups, and PRTG/Prometheus/Zabbix integrations. Ships as a Docker container, native Windows service, or native Linux service.",
+      "stack": [
+        "TypeScript",
+        "React",
+        "Express",
+        "Prisma",
+        "ESP32-C3",
+        "Docker"
+      ]
+    },
+    {
+      "repo": "pi-paas",
+      "icon": "🫐",
+      "title": "Pi-PaaS",
+      "status": "Active",
+      "type": "Open Source",
+      "lang": "HTML / JS / Shell",
+      "description": "The tiniest self-hosted PaaS for Raspberry Pi. Deploy, manage, edit and backup web apps from your browser. Two editions on separate branches: **Standalone** (main, no Docker) and **Docker** (containerized apps with auto-Dockerfile generation). Built-in CodeMirror editor, scheduled backups, SQLite/PostgreSQL support, multi-distro installer.",
+      "stack": [
+        "Node.js",
+        "HTML",
+        "Shell",
+        "Docker"
+      ]
+    },
+    {
+      "repo": "GBP-Downloader",
+      "icon": "🎮",
+      "title": "GBP-Downloader",
+      "status": "Active",
+      "type": "Web App / Retrogaming",
+      "lang": "HTML / JavaScript",
+      "description": "Single-page web tools for the **Game Boy Printer Emulator** ecosystem — zero install, runs entirely in the browser via the Web Serial API. Receive Game Boy Camera photos from an Arduino over USB, decode 2bpp tile data into native PNG (single or batch ZIP export), and flash the GBP Emulator firmware onto Arduino Nano/Uno using STK500v1 — no `avrdude`, no Arduino IDE. Hosted on GitHub Pages: **[hexlions.github.io/GBP-Downloader →](https://hexlions.github.io/GBP-Downloader/)**",
+      "stack": [
+        "HTML",
+        "JavaScript",
+        "Web Serial API",
+        "STK500v1",
+        "Arduino"
+      ]
+    },
+    {
+      "repo": "dexframe",
+      "icon": "🖼️",
+      "title": "DexFrame",
+      "status": "Active",
+      "type": "Embedded / E-paper",
+      "lang": "C++ / HTML",
+      "description": "An e-paper showcase for your Pokémon: pick one, fill in its card, and DexFrame renders it with crisp pixel-art sprites on a 4.2\" e-ink panel. Pages for portrait, moves, stats, weaknesses, trainer card, Hall of Fame and Pokémon of the day, rotated on a timer; managed from a web page served by the ESP32 itself. No server, no cloud, deep sleep on LiPo.",
+      "stack": [
+        "C++",
+        "ESP32",
+        "E-paper",
+        "Canvas",
+        "LittleFS",
+        "OpenSCAD"
+      ]
+    },
+    {
+      "repo": "Paperdesk",
+      "icon": "🖥️",
+      "title": "PaperDesk",
+      "status": "Active",
+      "type": "Embedded / E-paper",
+      "lang": "C / C++",
+      "version": "v4.2",
+      "description": "Your to-do list on e-paper: a low-power task board on an ESP32 (LOLIN32 Lite) and a 4.2\" display. Manage tasks from a local PWA at `paperdesk.local` or a full Telegram bot with scheduled reminders for urgent and overdue tasks. Priorities, categories, due badges, deep sleep and battery monitoring: weeks on a single LiPo charge.",
+      "stack": [
+        "C++",
+        "ESP32",
+        "E-paper",
+        "Telegram Bot",
+        "PWA"
+      ]
+    },
+    {
+      "repo": "ds-game-library",
+      "icon": "🎴",
+      "title": "Nintendo DS Library",
+      "status": "Active",
+      "type": "Web App / Retrogaming",
+      "lang": "JavaScript",
+      "description": "Nintendo DS game collection tracker, preloaded with all **3,255** official DS games: tick what you own, rate, add notes and playtime. Real box art for ~74% of games, region flags, search and filters, dark/light theme. Saves to a local JSON file, nothing leaves your device. **[Live demo →](https://hexlions.github.io/ds-game-library/)**",
+      "stack": [
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "File System Access API"
+      ]
+    },
+    {
+      "repo": "E3NG-1.2-Config",
+      "icon": "⚙️",
+      "title": "E3NG 1.2 Config",
+      "status": "Maintained",
+      "type": "Klipper Config",
+      "lang": "Firmware / Klipper",
+      "description": "Modern Klipper configuration for Ender 3 NG CoreXY with Orbiter 2.0 direct drive. 40+ macros, intelligent LCD menu (ST7920), material profiles (PLA/PETG/ABS/ASA/TPU), PA calibration generator, smart START_PRINT/END_PRINT, automated filament change.",
+      "stack": [
+        "Klipper",
+        "Orbiter 2.0",
+        "BLTouch",
+        "TMC2209"
+      ]
+    },
+    {
+      "repo": "esp01-monitor",
+      "icon": "📡",
+      "title": "ESP01-Monitor",
+      "status": "Active",
+      "type": "Embedded / IoT",
+      "lang": "C++",
+      "version": "v2.1",
+      "description": "ESP8266-based service monitoring system for homelab. Monitors up to 50 HTTP/HTTPS services with OLED display, web dashboard and smart Telegram notifications with rate limiting, RAM-aware queue, and anti-restart protection.",
+      "stack": [
+        "C++",
+        "Arduino",
+        "ESP8266",
+        "Telegram Bot"
+      ]
+    },
+    {
+      "repo": "ESP32-CAM-for-Klipper",
+      "icon": "📷",
+      "title": "ESP32-CAM for Klipper",
+      "status": "Active",
+      "type": "Embedded / 3D Print",
+      "lang": "C++",
+      "description": "Single-file MJPEG streaming firmware for AI Thinker ESP32-CAM optimized for Mainsail/Fluidd. Dedicated FreeRTOS stream task, WiFi watchdog with auto-restart, HTTP-controlled flash LED with Klipper macro integration.",
+      "stack": [
+        "C++",
+        "ESP32",
+        "Klipper",
+        "MJPEG"
+      ]
+    },
+    {
+      "repo": "CosplayRPG",
+      "icon": "⚔️",
+      "title": "CosplayRPG",
+      "status": "Active",
+      "type": "Wearable / IoT",
+      "lang": "C++",
+      "description": "Wearable cosplay RPG badge built on ESP-01S + 0.96\" OLED. Generates a personalized character card with deterministic stats from your name, fetches live Italian cosplay conventions from cosplayersitaliani.it, NTP clock, captive portal WiFi setup, persistent EEPROM config.",
+      "stack": [
+        "C++",
+        "ESP-01S",
+        "SSD1306",
+        "NTP"
+      ]
+    },
+    {
+      "repo": "Threaded-Insert-Press-Open-source",
+      "icon": "🔧",
+      "title": "Threaded Insert Press",
+      "status": "Active",
+      "type": "Open Source",
+      "lang": "CAD / Manufacturing",
+      "description": "70% 3D-printable precision press for heat-set threaded inserts. V-slot linear motion, weight-assisted gravity-powered insertion, ~$30 build cost. Compatible with M2-M5 inserts, includes BOM and full assembly guide.",
+      "stack": [
+        "Fusion 360",
+        "STL",
+        "V-slot",
+        "Mechanical Design"
+      ]
+    }
+  ]
+}

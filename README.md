@@ -84,6 +84,7 @@
 └──╼ $ ls -lah --sort=stars
 ```
 
+<!-- PROJECTS:START -->
 <div align="center">
 
 <table>
@@ -134,7 +135,7 @@ CPU, memory, network, disk I/O and disk space **per Docker Compose stack** (not 
 
 ```
 ┌──────────────────────────────────┐
-│  STATUS: New                     │
+│  STATUS: New   v0.2.0            │
 │  TYPE:   Self-hosted / Homelab   │
 │  LANG:   Python                  │
 └──────────────────────────────────┘
@@ -370,6 +371,7 @@ Wearable cosplay RPG badge built on ESP-01S + 0.96" OLED. Generates a personaliz
 </table>
 
 </div>
+<!-- PROJECTS:END -->
 
 ---
 
