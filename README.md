@@ -95,7 +95,7 @@
 
 ```
 ┌──────────────────────────────────┐
-│  STATUS: Active   v0.38.0   ⭐ 3 │
+│  STATUS: Active   v0.39.0   ⭐ 3 │
 │  TYPE:   Self-hosted / Homelab   │
 │  LANG:   Python / TypeScript     │
 └──────────────────────────────────┘
