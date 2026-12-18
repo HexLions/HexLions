@@ -175,7 +175,7 @@ Self-hosted rack temperature & humidity monitor: ESP32-C3 + SHT31-D sensor, live
 
 ```
 ┌──────────────────────────────────┐
-│  STATUS: Active          ⭐ 14   │
+│  STATUS: Active          ⭐ 13   │
 │  TYPE:   Open Source             │
 │  LANG:   HTML / JS / Shell       │
 └──────────────────────────────────┘
